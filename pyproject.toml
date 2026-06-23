@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semver-tool-cli"
+version = "0.1.0"
+description = "Parse, compare, sort, bump, and range-match semantic versions (SemVer 2.0.0 + npm-style ranges). Pure stdlib CLI + library."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott", email = "amarel.taylor.s@gmail.com" }]
+keywords = ["semver", "semantic-versioning", "version", "range", "bump", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Version Control",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Amarel-Taylor-Scott/semver-tool"
+Repository = "https://github.com/Amarel-Taylor-Scott/semver-tool"
+Issues = "https://github.com/Amarel-Taylor-Scott/semver-tool/issues"
+
+[project.scripts]
+semver = "semver_tool.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["semver_tool"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
