@@ -1,0 +1,38 @@
+[
+  {
+    "expect": {
+      "report": {
+        "result": 1
+      }
+    },
+    "inputs": {
+      "a": "1.0.0",
+      "b": "1.0.0-rc.1"
+    },
+    "parameters": {}
+  },
+  {
+    "expect": {
+      "report": {
+        "result": -1
+      }
+    },
+    "inputs": {
+      "a": "1.2.0",
+      "b": "1.10.0"
+    },
+    "parameters": {}
+  },
+  {
+    "expect": {
+      "report": {
+        "result": 0
+      }
+    },
+    "inputs": {
+      "a": "2.0.0+build5",
+      "b": "2.0.0"
+    },
+    "parameters": {}
+  }
+]

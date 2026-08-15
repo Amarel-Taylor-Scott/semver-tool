@@ -1,0 +1,39 @@
+[
+  {
+    "expect": {
+      "report": {
+        "build": [
+          "b2"
+        ],
+        "major": 1,
+        "minor": 2,
+        "patch": 3,
+        "prerelease": [
+          "rc",
+          "1"
+        ],
+        "text": "1.2.3-rc.1+b2"
+      }
+    },
+    "inputs": {
+      "version": "1.2.3-rc.1+b2"
+    },
+    "parameters": {}
+  },
+  {
+    "expect": {
+      "report": {
+        "build": [],
+        "major": 0,
+        "minor": 9,
+        "patch": 0,
+        "prerelease": [],
+        "text": "0.9.0"
+      }
+    },
+    "inputs": {
+      "version": "0.9.0"
+    },
+    "parameters": {}
+  }
+]

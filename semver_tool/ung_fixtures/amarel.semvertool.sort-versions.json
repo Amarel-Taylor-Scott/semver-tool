@@ -1,0 +1,57 @@
+[
+  {
+    "expect": {
+      "versions": [
+        "0.9.9",
+        "1.0.0-rc.1",
+        "1.0.0",
+        "1.2.0"
+      ]
+    },
+    "inputs": {
+      "versions": [
+        "1.2.0",
+        "0.9.9",
+        "1.0.0-rc.1",
+        "1.0.0"
+      ]
+    },
+    "parameters": {}
+  },
+  {
+    "expect": {
+      "versions": [
+        "1.10.0",
+        "1.9.0"
+      ]
+    },
+    "inputs": {
+      "versions": [
+        "1.10.0",
+        "1.9.0"
+      ]
+    },
+    "parameters": {
+      "reverse": true
+    }
+  },
+  {
+    "expect": {
+      "versions": [
+        "1.0.0-alpha",
+        "1.0.0-alpha.1",
+        "1.0.0-beta",
+        "1.0.0"
+      ]
+    },
+    "inputs": {
+      "versions": [
+        "1.0.0-alpha",
+        "1.0.0-alpha.1",
+        "1.0.0-beta",
+        "1.0.0"
+      ]
+    },
+    "parameters": {}
+  }
+]

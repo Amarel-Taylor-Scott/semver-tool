@@ -1,0 +1,36 @@
+[
+  {
+    "expect": {
+      "report": {
+        "found": true,
+        "version": "1.9.9"
+      }
+    },
+    "inputs": {
+      "range_text": "^1.0.0",
+      "versions": [
+        "1.0.0",
+        "1.2.0",
+        "1.9.9",
+        "2.0.0"
+      ]
+    },
+    "parameters": {}
+  },
+  {
+    "expect": {
+      "report": {
+        "found": false,
+        "version": null
+      }
+    },
+    "inputs": {
+      "range_text": "^1.0.0",
+      "versions": [
+        "3.0.0",
+        "4.0.0"
+      ]
+    },
+    "parameters": {}
+  }
+]
