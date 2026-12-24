@@ -1,0 +1,11 @@
+{"from": "github:Amarel-Taylor-Scott/semver-tool/README.md#install", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/README.md#library", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/README.md#notes--limits", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/README.md#supported-ranges", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/README.md#why", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/semver_tool", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/semver_tool/__init__.py", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/semver_tool/cli.py", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/semver_tool/core.py", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/semver_tool/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/semver-tool/tests", "to": "github:Amarel-Taylor-Scott/semver-tool", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

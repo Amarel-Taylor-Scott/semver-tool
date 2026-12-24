@@ -1,0 +1,27 @@
+# semver-tool
+
+> Parse, compare, sort, bump, and range-match semantic versions (SemVer 2.0.0 + npm-style ranges). Pure stdlib. A small, dependency-free toolkit for Semantic Versioning 2.0.0, parse, compare, sort, bump, and test versions against npm-style ranges, from the shell or as a library.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Why](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/README.md#why): Shell scripting / CI. semver satisfies "$v" "^1.2.0" as a gate; semver max to pick the newest compatible tag; semver bump in a release script; Correct comparisons.
+- [Install](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/README.md#install): (Or copy the semver_tool/ package, no dependencies.)
+- [Supported ranges](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/README.md#supported-ranges): Pre-releases are excluded from a range unless a comparator explicitly pins the same major.minor.patch with a pre-release (so 2.0.0-alpha does not satisfy ^1.0.0).
+- [Library](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/README.md#library): Version objects are immutable, hashable, and fully ordered (<, <=, ==, …).
+- [Notes & limits](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/README.md#notes--limits): Strict SemVer parsing: 1.2.3 is valid, v1.2.3, 1.2, and 01.2.3 are not; Range support is a practical subset of node-semver (the table above), it doesn't implement every advanced
+
+## Parts
+
+- [semver_tool/__init__.py](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/semver_tool/__init__.py): semver-tool, parse, compare, sort, bump, and range-match SemVer 2.0.0 (pure stdlib). File semver_tool/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/semver_tool/cli.py): semver-tool CLI, work with semantic versions from the shell. File semver_tool/cli.py.
+- [core.py](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/semver_tool/core.py): Semantic Versioning 2.0.0, parse, compare, sort, bump, and range matching. File semver_tool/core.py.
+- [ung_nodes.py](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/semver_tool/ung_nodes.py): UNG node adapters for semver-tool, JSON-in/JSON-out SemVer 2.0.0 operations. File semver_tool/ung_nodes.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/semver-tool/blob/main/graph/connections.jsonl): what belongs to what
